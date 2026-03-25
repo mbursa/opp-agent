@@ -1,0 +1,42 @@
+# Python bytecode and interpreter caches.
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Packaging and build artifacts.
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Virtual environments.
+.venv/
+venv/
+env/
+ENV/
+
+# Test and tooling caches.
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local environment files and secrets.
+.env
+.env.*
+!.env.agent.example
+
+# Agent output and local runtime files.
+out/
+*.log
+
+# Editor and operating system artifacts.
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
